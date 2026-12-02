@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:
+## Date:2/12/2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -343,6 +343,7 @@ document.addEventListener("keydown", function(event) {
 
 ```
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-02 133522" src="https://github.com/user-attachments/assets/29c798e4-c042-4191-b4f6-321bc952680b" />
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
